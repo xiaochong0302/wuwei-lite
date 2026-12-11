@@ -180,6 +180,16 @@ $config['cors']['allow_headers'] = '*';
 $config['cors']['allow_methods'] = ['GET', 'POST', 'OPTIONS'];
 
 /**
+ * 雪花算法（Datacenter ID）
+ */
+$config['snowflake']['datacenter_id'] = 1;
+
+/**
+ * 雪花算法（Worker ID）
+ */
+$config['snowflake']['worker_id'] = 1;
+
+/**
  * PayPal's payment configuration (for development/testing, only valid when env=sandbox, higher priority)
  */
 $config['payment']['paypal'] = [

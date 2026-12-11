@@ -7,7 +7,7 @@
 
 namespace App\Models;
 
-use App\Library\Utils\ShortIdCodec;
+use App\Library\Utils\Snowflake;
 use Phalcon\Di\Di;
 use Phalcon\Mvc\Model\Behavior\SoftDelete;
 
@@ -243,7 +243,7 @@ class Order extends Model
 
     public function afterCreate(): void
     {
-        $this->sn = ShortIdCodec::encode($this->id);
+        $this->sn = Snowflake::id();
 
         $this->update();
     }

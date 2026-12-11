@@ -10,20 +10,20 @@
     "ext-openssl": "*",
     "ext-fileinfo": "*",
     "ext-zend-opcache": "*",
-    "guzzlehttp/guzzle": "^7.9",
+    "guzzlehttp/guzzle": "^7.15",
     "adamz01h/php-cron-scheduler": "^3.0",
     "hightman/xunsearch": "^1.4",
     "league/commonmark": "^2.10",
     "intervention/image": "^4.3",
     "stripe/stripe-php": "^17.0",
     "paypal/paypal-server-sdk": "^1.0",
-    "phpmailer/phpmailer": "^6.10",
+    "phpmailer/phpmailer": "^7.3",
     "whichbrowser/parser": "^2.1",
     "robmorgan/phinx": "^0.16",
-    "sqids/sqids": "^0.5.0"
+    "godruoyi/php-snowflake": "^3.2"
   },
   "require-dev": {
-    "xiaochong0302/phalcon-ide-stubs": "^5.20.3",
+    "xiaochong0302/phalcon-ide-stubs": "^5.23",
     "odan/phinx-migrations-generator": "^6.3"
   },
   "repositories": {
