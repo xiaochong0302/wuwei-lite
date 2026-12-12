@@ -9,6 +9,7 @@
     "ext-iconv": "*",
     "ext-openssl": "*",
     "ext-fileinfo": "*",
+    "ext-mbstring": "*",
     "ext-zend-opcache": "*",
     "guzzlehttp/guzzle": "^7.15",
     "adamz01h/php-cron-scheduler": "^3.0",

@@ -50,6 +50,8 @@ class Chapter extends Handler
     {
         $searcher = new LessonSearcherService();
 
+        $query = $this->handleKeywords($query);
+
         return $searcher->getRelatedQuery($query, $limit);
     }
 

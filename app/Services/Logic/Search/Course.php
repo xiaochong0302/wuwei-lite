@@ -50,6 +50,8 @@ class Course extends Handler
     {
         $searcher = new CourseSearcherService();
 
+        $query = $this->handleKeywords($query);
+
         return $searcher->getRelatedQuery($query, $limit);
     }
 
