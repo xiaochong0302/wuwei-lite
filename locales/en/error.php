@@ -37,7 +37,7 @@ $lang['account.invalid_email'] = 'Invalid email';
 $lang['account.invalid_pwd'] = 'Invalid password (letters|numbers|special characters 6-16 characters)';
 $lang['account.email_taken'] = 'Email already taken';
 $lang['account.pwd_not_match'] = 'Passwords do not match';
-$lang['account.origin_pwd_incorrect'] = 'Original password incorrect';
+$lang['account.current_pwd_incorrect'] = 'Current password incorrect';
 $lang['account.login_pwd_incorrect'] = 'Login password incorrect';
 
 $lang['user.not_found'] = 'User not found';

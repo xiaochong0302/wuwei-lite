@@ -321,9 +321,9 @@ function kg_anonymous(string $str): string
 function kg_human_number(int $number): string
 {
     if ($number > 1000000) {
-        $result = round($number / 1000000, 1) . 'm';
+        $result = sprintf('%.1f', round($number / 1000000, 1)) . 'm';
     } elseif ($number > 1000) {
-        $result = round($number / 1000, 1) . 'k';
+        $result = sprintf('%.1f', round($number / 1000, 1)) . 'k';
     } else {
         $result = $number;
     }

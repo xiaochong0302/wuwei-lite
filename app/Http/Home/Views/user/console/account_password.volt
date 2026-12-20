@@ -11,9 +11,9 @@
                 </div>
                 <form class="layui-form security-form" method="POST" action="{{ url({'for':'home.account.update_pwd'}) }}">
                     <div class="layui-form-item">
-                        <label class="layui-form-label">{{ locale._('old_pwd') }}</label>
+                        <label class="layui-form-label">{{ locale._('current_pwd') }}</label>
                         <div class="layui-input-block">
-                            <input class="layui-input" type="password" name="old_password" autocomplete="off" lay-affix="eye" lay-verify="required">
+                            <input class="layui-input" type="password" name="current_password" autocomplete="off" lay-affix="eye" lay-verify="required">
                         </div>
                     </div>
                     <div class="layui-form-item">
