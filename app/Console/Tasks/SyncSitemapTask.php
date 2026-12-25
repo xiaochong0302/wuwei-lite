@@ -8,10 +8,9 @@
 namespace App\Console\Tasks;
 
 use App\Library\Sitemap;
-use App\Models\Course as CourseModel;
 use App\Models\Chapter as ChapterModel;
+use App\Models\Course as CourseModel;
 use App\Models\Page as PageModel;
-use App\Services\Service as AppService;
 use Phalcon\Mvc\Model\Resultset;
 
 class SyncSitemapTask extends Task
@@ -50,9 +49,7 @@ class SyncSitemapTask extends Task
 
     protected function getSiteUrl()
     {
-        $service = new AppService();
-
-        $settings = $service->getSettings('site');
+        $settings = $this->getSettings('site');
 
         return $settings['url'] ?? '';
     }

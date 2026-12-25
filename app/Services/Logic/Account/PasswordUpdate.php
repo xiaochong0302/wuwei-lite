@@ -28,7 +28,13 @@ class PasswordUpdate extends LogicService
 
         $accountValidator = new AccountValidator();
 
-        $accountValidator->checkCurrentPassword($account, $post['current_password']);
+        /**
+         * 未设置过密码不检查原密码
+         */
+        if (!empty($account->password)) {
+            $currentPassword = $post['current_password'] ?? $post['origin_password'];
+            $accountValidator->checkCurrentPassword($account, $currentPassword);
+        }
 
         $newPassword = $accountValidator->checkPassword($post['new_password']);
 
