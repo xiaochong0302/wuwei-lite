@@ -28,6 +28,13 @@ class Verify extends Service
         return $code;
     }
 
+    public function deleteEmailCode(string $email): bool
+    {
+        $key = $this->getEmailCacheKey($email);
+
+        return $this->cache->delete($key);
+    }
+
     public function checkEmailCode(string $email, string $code): bool
     {
         $cache = $this->getCache();

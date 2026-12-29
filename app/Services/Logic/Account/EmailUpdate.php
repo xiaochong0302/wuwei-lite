@@ -10,6 +10,7 @@ namespace App\Services\Logic\Account;
 use App\Models\Account as AccountModel;
 use App\Repos\Account as AccountRepo;
 use App\Services\Logic\Service as LogicService;
+use App\Services\Verify as VerifyService;
 use App\Validators\Account as AccountValidator;
 use App\Validators\Verify as VerifyValidator;
 
@@ -43,6 +44,10 @@ class EmailUpdate extends LogicService
         $account->email = $email;
 
         $account->update();
+
+        $verifyService = new VerifyService();
+
+        $verifyService->deleteEmailCode($post['email']);
 
         return $account;
     }
